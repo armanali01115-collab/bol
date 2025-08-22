@@ -1,0 +1,47 @@
+@keyframes abc {
+    0%{
+        transform: translate(0,0);
+    }
+    100%{
+        transform: translate(0,500px);
+    }
+}
+
+
+
+.comm{
+    height: 200px;
+    width: 200px;
+    border: 2px solid red;
+    display:inline-block ;
+    border-radius: 200px;
+    text-align: center;
+    line-height: 200px;
+    color: white;
+    /* animation-name: abc;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+    animation-direction: alternate; */
+    animation: abc 2s ease-in infinite alternate;
+}
+.a{
+    background-color: blue;
+    
+}
+
+.b{
+    background-color: red;
+    animation-delay: 0.5s;
+}
+
+.c{
+    background-color: yellow;
+    animation-delay: 0.8s;
+}
+
+.d{
+    background-color: green;
+    animation-delay: 0.4s ;
+}
+
